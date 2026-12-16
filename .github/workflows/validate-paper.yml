@@ -1,0 +1,23 @@
+name: Validate GibbsSwarm Paper Artifacts
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install dependencies and run tests
+        run: |
+          pip install numpy scipy matplotlib pytest pypdf
+          pytest -q tests
+      - name: Verify figures, PDF, and LaTeX manuscript
+        run: |
+          python -c "import xml.etree.ElementTree as ET, pathlib; svgs = list(pathlib.Path('figures').glob('*.svg')); assert len(svgs) == 4; [ET.parse(s) for s in svgs]; assert pathlib.Path('GibbsSwarm_Thermodynamic_Consensus_2026.pdf').stat().st_size > 100000; assert pathlib.Path('paper.tex').exists() and pathlib.Path('references.bib').exists(); print('All artifacts verified')"

@@ -1,0 +1,312 @@
+{
+  "n_seeds": 40,
+  "closed_crn_max_dF": 3.3306690738754696e-15,
+  "closed_crn_F0": 29.002240434701495,
+  "closed_crn_F_end": -1.5543122344752192e-15,
+  "closed_crn_equilibrium": [
+    7.254842416387978,
+    1.2548424163879783,
+    12.745157583612022
+  ],
+  "ssa_seed42_final_completed": 1924,
+  "elapsed_s": 28.129,
+  "policies": {
+    "greedy_rr": {
+      "n_seeds": 40.0,
+      "completion_rate_pct_mean": 99.37716114983303,
+      "completion_rate_pct_std": 0.2024806884541985,
+      "throughput_mean": 14.858055555555557,
+      "throughput_std": 0.41704341941243206,
+      "waste_ratio_pct_mean": 10.828945728015489,
+      "waste_ratio_pct_std": 1.0076471099464912,
+      "mean_latency_mean": 1.4129074703342137,
+      "mean_latency_std": 0.29008726637366167,
+      "p95_latency_mean": 4.1740767710893865,
+      "p95_latency_std": 1.1853453602516308,
+      "oscillation_index_mean": 0.44404894327030037,
+      "oscillation_index_std": 0.05855898369598413,
+      "peak_queue_shock_mean": 79.0,
+      "peak_queue_shock_std": 25.422582329647245,
+      "recovery_time_s_mean": 3.1775,
+      "recovery_time_s_std": 1.2427198252633473
+    },
+    "backoff_vote": {
+      "n_seeds": 40.0,
+      "completion_rate_pct_mean": 99.42469776566946,
+      "completion_rate_pct_std": 0.1843859245368579,
+      "throughput_mean": 14.865277777777777,
+      "throughput_std": 0.42128541672186265,
+      "waste_ratio_pct_mean": 25.294892374346222,
+      "waste_ratio_pct_std": 1.1546631079191025,
+      "mean_latency_mean": 2.2008187426810815,
+      "mean_latency_std": 0.3651423215923882,
+      "p95_latency_mean": 5.923235132435823,
+      "p95_latency_std": 0.9238296160561957,
+      "oscillation_index_mean": 0.6076195773081201,
+      "oscillation_index_std": 0.0524652239089338,
+      "peak_queue_shock_mean": 141.025,
+      "peak_queue_shock_std": 26.14602730033271,
+      "recovery_time_s_mean": 8.447500000000002,
+      "recovery_time_s_std": 1.9727616332285212
+    },
+    "pid_controller": {
+      "n_seeds": 40.0,
+      "completion_rate_pct_mean": 75.76373900455864,
+      "completion_rate_pct_std": 3.720403304854454,
+      "throughput_mean": 11.321111111111112,
+      "throughput_std": 0.5087073414327768,
+      "waste_ratio_pct_mean": 6.7372745239433955,
+      "waste_ratio_pct_std": 0.9801681742985543,
+      "mean_latency_mean": 6.712580873586868,
+      "mean_latency_std": 0.9669134125550157,
+      "p95_latency_mean": 25.994897430627997,
+      "p95_latency_std": 2.2844666748667484,
+      "oscillation_index_mean": 0.7334538375973304,
+      "oscillation_index_std": 0.04716712549943967,
+      "peak_queue_shock_mean": 277.3,
+      "peak_queue_shock_std": 51.87074665911759,
+      "recovery_time_s_mean": 30.0,
+      "recovery_time_s_std": 0.0
+    },
+    "gibbsswarm_crn": {
+      "n_seeds": 40.0,
+      "completion_rate_pct_mean": 99.4599052381206,
+      "completion_rate_pct_std": 0.1659234108982911,
+      "throughput_mean": 14.870555555555558,
+      "throughput_std": 0.4216937012980709,
+      "waste_ratio_pct_mean": 11.991827091284563,
+      "waste_ratio_pct_std": 1.3996037539490458,
+      "mean_latency_mean": 1.4314264242948005,
+      "mean_latency_std": 0.25388120161865013,
+      "p95_latency_mean": 3.9569874824844242,
+      "p95_latency_std": 0.7261076221766122,
+      "oscillation_index_mean": 0.5491657397107897,
+      "oscillation_index_std": 0.03783087129504771,
+      "peak_queue_shock_mean": 85.25,
+      "peak_queue_shock_std": 22.731148853613366,
+      "recovery_time_s_mean": 4.4825,
+      "recovery_time_s_std": 1.1866538820976553
+    },
+    "gibbsswarm_tuned": {
+      "n_seeds": 40.0,
+      "completion_rate_pct_mean": 99.45198469259996,
+      "completion_rate_pct_std": 0.1861836000837707,
+      "throughput_mean": 14.869444444444445,
+      "throughput_std": 0.42452326948132946,
+      "waste_ratio_pct_mean": 10.750904766330489,
+      "waste_ratio_pct_std": 1.4643560181114934,
+      "mean_latency_mean": 1.3607024326135644,
+      "mean_latency_std": 0.27781704778041694,
+      "p95_latency_mean": 3.713641339746782,
+      "p95_latency_std": 0.8306819650173558,
+      "oscillation_index_mean": 0.5317296996662959,
+      "oscillation_index_std": 0.05257500685663737,
+      "peak_queue_shock_mean": 78.2,
+      "peak_queue_shock_std": 24.520216671983665,
+      "recovery_time_s_mean": 3.88,
+      "recovery_time_s_std": 1.2547754932503021
+    }
+  },
+  "sweep": [
+    {
+      "hill_n": 1.0,
+      "temperature": 0.3,
+      "throughput_mean": 14.897777777777778,
+      "waste_pct_mean": 13.833756589494548,
+      "p95_latency_mean": 4.270637866299428,
+      "recovery_s_mean": 6.1933333333333325
+    },
+    {
+      "hill_n": 1.0,
+      "temperature": 0.6,
+      "throughput_mean": 14.899259259259258,
+      "waste_pct_mean": 12.800363348598315,
+      "p95_latency_mean": 4.083196894535353,
+      "recovery_s_mean": 5.04
+    },
+    {
+      "hill_n": 1.0,
+      "temperature": 1.0,
+      "throughput_mean": 14.894814814814813,
+      "waste_pct_mean": 12.294775297783199,
+      "p95_latency_mean": 4.097808498325263,
+      "recovery_s_mean": 4.413333333333333
+    },
+    {
+      "hill_n": 1.0,
+      "temperature": 2.0,
+      "throughput_mean": 14.897037037037036,
+      "waste_pct_mean": 10.638578281710734,
+      "p95_latency_mean": 3.616601699962651,
+      "recovery_s_mean": 3.7533333333333334
+    },
+    {
+      "hill_n": 1.0,
+      "temperature": 4.0,
+      "throughput_mean": 14.900740740740739,
+      "waste_pct_mean": 10.511331138926433,
+      "p95_latency_mean": 3.79875740805888,
+      "recovery_s_mean": 3.8800000000000003
+    },
+    {
+      "hill_n": 1.5,
+      "temperature": 0.3,
+      "throughput_mean": 14.906666666666665,
+      "waste_pct_mean": 13.959074046428896,
+      "p95_latency_mean": 4.349812181333817,
+      "recovery_s_mean": 5.880000000000001
+    },
+    {
+      "hill_n": 1.5,
+      "temperature": 0.6,
+      "throughput_mean": 14.9,
+      "waste_pct_mean": 13.003866092442456,
+      "p95_latency_mean": 4.1899201096717436,
+      "recovery_s_mean": 5.386666666666667
+    },
+    {
+      "hill_n": 1.5,
+      "temperature": 1.0,
+      "throughput_mean": 14.897777777777778,
+      "waste_pct_mean": 11.875632435297929,
+      "p95_latency_mean": 3.8611954687845094,
+      "recovery_s_mean": 4.313333333333334
+    },
+    {
+      "hill_n": 1.5,
+      "temperature": 2.0,
+      "throughput_mean": 14.894814814814815,
+      "waste_pct_mean": 11.05130508074205,
+      "p95_latency_mean": 3.6463843517063266,
+      "recovery_s_mean": 3.7733333333333334
+    },
+    {
+      "hill_n": 1.5,
+      "temperature": 4.0,
+      "throughput_mean": 14.897777777777778,
+      "waste_pct_mean": 10.671177986413257,
+      "p95_latency_mean": 3.750401532815522,
+      "recovery_s_mean": 3.7466666666666666
+    },
+    {
+      "hill_n": 2.0,
+      "temperature": 0.3,
+      "throughput_mean": 14.900740740740739,
+      "waste_pct_mean": 14.141059869616798,
+      "p95_latency_mean": 4.301068817307712,
+      "recovery_s_mean": 6.239999999999999
+    },
+    {
+      "hill_n": 2.0,
+      "temperature": 0.6,
+      "throughput_mean": 14.899259259259258,
+      "waste_pct_mean": 12.250886753935966,
+      "p95_latency_mean": 4.08278000132326,
+      "recovery_s_mean": 4.793333333333334
+    },
+    {
+      "hill_n": 2.0,
+      "temperature": 1.0,
+      "throughput_mean": 14.895555555555555,
+      "waste_pct_mean": 11.867122046909822,
+      "p95_latency_mean": 4.000255491903255,
+      "recovery_s_mean": 4.073333333333334
+    },
+    {
+      "hill_n": 2.0,
+      "temperature": 2.0,
+      "throughput_mean": 14.894814814814815,
+      "waste_pct_mean": 10.890166280216217,
+      "p95_latency_mean": 3.7203320261087622,
+      "recovery_s_mean": 3.8333333333333344
+    },
+    {
+      "hill_n": 2.0,
+      "temperature": 4.0,
+      "throughput_mean": 14.897777777777778,
+      "waste_pct_mean": 10.57807187131954,
+      "p95_latency_mean": 3.6703966447045446,
+      "recovery_s_mean": 3.626666666666666
+    },
+    {
+      "hill_n": 3.0,
+      "temperature": 0.3,
+      "throughput_mean": 14.904444444444445,
+      "waste_pct_mean": 14.19633815666858,
+      "p95_latency_mean": 4.311760268984154,
+      "recovery_s_mean": 6.0600000000000005
+    },
+    {
+      "hill_n": 3.0,
+      "temperature": 0.6,
+      "throughput_mean": 14.901481481481483,
+      "waste_pct_mean": 12.672494158473281,
+      "p95_latency_mean": 3.9552695331970975,
+      "recovery_s_mean": 4.706666666666667
+    },
+    {
+      "hill_n": 3.0,
+      "temperature": 1.0,
+      "throughput_mean": 14.900740740740739,
+      "waste_pct_mean": 11.805666839807218,
+      "p95_latency_mean": 3.9571644299932323,
+      "recovery_s_mean": 4.153333333333333
+    },
+    {
+      "hill_n": 3.0,
+      "temperature": 2.0,
+      "throughput_mean": 14.897037037037034,
+      "waste_pct_mean": 10.943243920500015,
+      "p95_latency_mean": 3.6773499965958343,
+      "recovery_s_mean": 3.786666666666667
+    },
+    {
+      "hill_n": 3.0,
+      "temperature": 4.0,
+      "throughput_mean": 14.89185185185185,
+      "waste_pct_mean": 10.489157825474129,
+      "p95_latency_mean": 3.6809621412743048,
+      "recovery_s_mean": 3.6533333333333333
+    },
+    {
+      "hill_n": 4.0,
+      "temperature": 0.3,
+      "throughput_mean": 14.905925925925926,
+      "waste_pct_mean": 13.788368865340049,
+      "p95_latency_mean": 4.225473456989052,
+      "recovery_s_mean": 5.820000000000001
+    },
+    {
+      "hill_n": 4.0,
+      "temperature": 0.6,
+      "throughput_mean": 14.90444444444444,
+      "waste_pct_mean": 12.844100877625278,
+      "p95_latency_mean": 4.079026149462818,
+      "recovery_s_mean": 4.786666666666667
+    },
+    {
+      "hill_n": 4.0,
+      "temperature": 1.0,
+      "throughput_mean": 14.900000000000002,
+      "waste_pct_mean": 11.844128648188718,
+      "p95_latency_mean": 3.845157519145859,
+      "recovery_s_mean": 4.193333333333333
+    },
+    {
+      "hill_n": 4.0,
+      "temperature": 2.0,
+      "throughput_mean": 14.898518518518518,
+      "waste_pct_mean": 11.029341034095978,
+      "p95_latency_mean": 3.7527390497118165,
+      "recovery_s_mean": 3.9533333333333336
+    },
+    {
+      "hill_n": 4.0,
+      "temperature": 4.0,
+      "throughput_mean": 14.894074074074073,
+      "waste_pct_mean": 10.488015023331718,
+      "p95_latency_mean": 3.5937085509621807,
+      "recovery_s_mean": 3.4866666666666664
+    }
+  ]
+}
