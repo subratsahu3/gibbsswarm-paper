@@ -3,3 +3,9 @@ __pycache__/
 *.pyc
 .pytest_cache/
 results/paper_print.html
+
+# Security & cache hygiene
+.env
+.env.*
+!.env.example
+security-artifacts/
